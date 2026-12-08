@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="slashing" data-era="5">
+<title>Рыцарский меч</title>
+<desc>Original era 6 slashing silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#3A3026" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#3A3026" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#3A3026" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#3A3026" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#8E2B2B" stroke="#6F87A6" stroke-width="0.7"/>
+<circle cx="-5" cy="0" r="1.4" fill="#6F87A6" stroke="#6F87A6" stroke-width="0.3"/>
+<path d="M27 -7.6499999999999995 Q72 -9 94 -5.8500000000000005 L108 0 L94 5.8500000000000005 Q72 9 27 7.6499999999999995 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 0 L105 0 L92 4.5 L29 4.9725 Z" fill="#3A3026" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33 -4.2075000000000005 L92 -3.15 L105 0" fill="none" stroke="#6F87A6" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21-18 Q14 0 21 18 L26 15 Q22 0 26-15 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="23" cy="-10" r="0.9" fill="#8E2B2B" stroke="#8E2B2B" stroke-width="0.4"/>
+<circle cx="23" cy="10" r="0.9" fill="#8E2B2B" stroke="#8E2B2B" stroke-width="0.4"/>
+</g>
+</svg>

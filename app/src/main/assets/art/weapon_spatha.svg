@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="slashing" data-era="4">
+<title>Спата</title>
+<desc>Original era 5 slashing silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#2F6BA8" stroke="#A8D0E6" stroke-width="0.7"/>
+<path d="M24 -6.8 Q74 -8 96 -5.2 L110 0 L96 5.2 Q74 8 24 6.8 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 0 L107 0 L94 4.0 L26 4.42 Z" fill="#6F6450" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 -3.74 L94 -2.8 L107 0" fill="none" stroke="#A8D0E6" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="-11" width="6" height="22" rx="2" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="1.5"/>
+</g>
+</svg>

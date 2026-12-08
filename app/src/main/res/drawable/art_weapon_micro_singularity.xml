@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from local original SVG; do not hand-edit. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="120dp" android:height="120dp" android:viewportWidth="120" android:viewportHeight="120">
+    <group android:translateX="24" android:translateY="110">
+        <group android:rotation="-48" android:pivotX="0" android:pivotY="0">
+            <path android:pathData="M-5-5 L17-5 L18 5 L-5 5 Z" android:fillColor="#161B3A" android:strokeColor="#3DF2FF" android:strokeWidth="1.4" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M-1-4 l2 8" android:fillColor="#00000000" android:strokeColor="#120F2A" android:strokeWidth="1.5" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M4-4 l2 8" android:fillColor="#00000000" android:strokeColor="#120F2A" android:strokeWidth="1.5" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M9-4 l2 8" android:fillColor="#00000000" android:strokeColor="#120F2A" android:strokeWidth="1.5" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M14-4 l2 8" android:fillColor="#00000000" android:strokeColor="#120F2A" android:strokeWidth="1.5" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M-7.0,0.0 a2.0,6.0 0 1,0 4.0,0 a2.0,6.0 0 1,0 -4.0,0 Z" android:fillColor="#3DF2FF" android:strokeColor="#0A0E24" android:strokeWidth="0.7" android:fillAlpha="1" android:strokeAlpha="1" />
+            <path android:pathData="M-6.4,0.0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 Z" android:fillColor="#FF4FD8" android:strokeColor="#FF4FD8" android:strokeWidth="0.3" android:fillAlpha="1" android:strokeAlpha="1" />
+            <path android:pathData="M3-8 L18-29 L44-29 L54-19 L61-26 L70-18 L65 1 L50 11 L14 8 Z" android:fillColor="#161B3A" android:strokeColor="#3DF2FF" android:strokeWidth="1.8" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M49.0,-22.0 a21.0,21.0 0 1,0 42.0,0 a21.0,21.0 0 1,0 -42.0,0 Z" android:fillColor="#120F2A" android:strokeColor="#3DF2FF" android:strokeWidth="2" android:fillAlpha="1" android:strokeAlpha="1" />
+            <path android:pathData="M43.0,-22.0 a27.0,9.0 0 1,0 54.0,0 a27.0,9.0 0 1,0 -54.0,0 Z" android:fillColor="#00000000" android:strokeColor="#FF4FD8" android:strokeWidth="1.8" android:fillAlpha="1" android:strokeAlpha="1" />
+            <path android:pathData="M60.0,-22.0 a10.0,10.0 0 1,0 20.0,0 a10.0,10.0 0 1,0 -20.0,0 Z" android:fillColor="#120F2A" android:strokeColor="#0A0E24" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" />
+            <path android:pathData="M50-35 L44-44 L58-43 M87-10 L97-4 L98-18" android:fillColor="#00000000" android:strokeColor="#3DF2FF" android:strokeWidth="1.8" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M14.8,-12.0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" android:fillColor="#3DF2FF" android:strokeColor="#3DF2FF" android:strokeWidth="0.4" android:fillAlpha="1" android:strokeAlpha="1" />
+            <path android:pathData="M21.8,-16.0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" android:fillColor="#3DF2FF" android:strokeColor="#3DF2FF" android:strokeWidth="0.4" android:fillAlpha="1" android:strokeAlpha="1" />
+            <path android:pathData="M28.8,-13.0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" android:fillColor="#3DF2FF" android:strokeColor="#3DF2FF" android:strokeWidth="0.4" android:fillAlpha="1" android:strokeAlpha="1" />
+        </group>
+    </group>
+</vector>

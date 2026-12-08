@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="3" data-ground-y="216">
+<title>Осадная черепаха</title>
+<desc>Original silhouette, era 4. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#2C3135" stroke="#2C3135" stroke-width="0.3" opacity=".24"/>
+<path d="M49 169 L79 98 L172 71 L282 101 L334 172 Z" fill="#2C3135" stroke="#B7462F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M79 98 L174 79 L282 101 L301 145 L67 145 Z" fill="#3A4045" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 103 L91 144" fill="none" stroke="#B7462F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M123 103 L118 144" fill="none" stroke="#B7462F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 103 L145 144" fill="none" stroke="#B7462F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 103 L172 144" fill="none" stroke="#B7462F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204 103 L199 144" fill="none" stroke="#B7462F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M231 103 L226 144" fill="none" stroke="#B7462F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M258 103 L253 144" fill="none" stroke="#B7462F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 165 H339 L355 176 L340 187 H82 Z" fill="#2C3135" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M331 165 L346 168 L359 177 L345 185 L331 187 Z" fill="#3A4045" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="96" cy="194" r="22" fill="#2C3135" stroke="#B7462F" stroke-width="2.5"/>
+<circle cx="96" cy="194" r="18" fill="#2C3135" stroke="#9AA3A8" stroke-width="0.8"/>
+<path d="M96 194 L114 194" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 194 L105 209.588" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 194 L87 209.588" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 194 L78 194" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 194 L87 178.412" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 194 L105 178.412" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="96" cy="194" r="4" fill="#3A4045" stroke="#9AA3A8" stroke-width="1"/>
+<circle cx="175" cy="194" r="22" fill="#2C3135" stroke="#B7462F" stroke-width="2.5"/>
+<circle cx="175" cy="194" r="18" fill="#2C3135" stroke="#9AA3A8" stroke-width="0.8"/>
+<path d="M175 194 L193 194" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 194 L184 209.588" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 194 L166 209.588" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 194 L157 194" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 194 L166 178.412" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 194 L184 178.412" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175" cy="194" r="4" fill="#3A4045" stroke="#9AA3A8" stroke-width="1"/>
+<circle cx="270" cy="194" r="22" fill="#2C3135" stroke="#B7462F" stroke-width="2.5"/>
+<circle cx="270" cy="194" r="18" fill="#2C3135" stroke="#9AA3A8" stroke-width="0.8"/>
+<path d="M270 194 L288 194" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 194 L279 209.588" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 194 L261 209.588" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 194 L252 194" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 194 L261 178.412" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 194 L279 178.412" fill="none" stroke="#B7462F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="270" cy="194" r="4" fill="#3A4045" stroke="#9AA3A8" stroke-width="1"/>
+<path d="M151 100 V163 M224 102 V163" fill="none" stroke="#B7462F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

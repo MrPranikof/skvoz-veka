@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="8" data-ground-y="216">
+<title>Спецназ</title>
+<desc>Original silhouette, era 9. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#2E3740" stroke="#2E3740" stroke-width="0.3" opacity=".24"/>
+<g transform="translate(191 216) scale(1)">
+<path d="M-17-59 L-24-8 L-31-2 L-30 0 H-5 L2-50 L10-4 L4 0 H34 L24-9 L23-61 Z" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-42 L-12-12 M15-42 L20-13" fill="none" stroke="#CFE3F2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-126 L15-126 L31-109 L24-66 L32-50 L-27-49 L-21-69 L-28-109 Z" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22-106 L-11-119 H11 L23-104 L17-77 L-16-76 Z" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-97 H16 M-16-86 H15 M0-116 V-79" fill="none" stroke="#1E6FE8" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-114 L-35-106 L-42-70 L-29-66 L-17-95 M20-114 L35-105 L44-75 L31-70 L17-95" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-43-95 L-29-103 L15-95 L62-117 L67-111 L22-85 L-13-87 L-29-74 Z" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-17-97 L12-93 L62-114" fill="none" stroke="#CFE3F2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="29" y="-112" width="20" height="7" rx="1" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.5"/>
+<rect x="-24" y="-72" width="48" height="8" rx="1" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.5"/>
+<rect x="-5" y="-72" width="10" height="8" rx="1" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.5"/>
+<path d="M-16-131 Q-22-154-5-162 Q17-168 21-145 L17-128 L6-120 L-10-123 Z" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-25-145 L-21-161 Q-2-177 20-161 L25-146 Z" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18-145 L18-146" fill="none" stroke="#CFE3F2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-17" y="-144" width="33" height="11" rx="4" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.5"/>
+<circle cx="-8" cy="-139" r="3" fill="#CFE3F2" stroke="#1E6FE8" stroke-width="1"/>
+<circle cx="8" cy="-139" r="3" fill="#CFE3F2" stroke="#1E6FE8" stroke-width="1"/>
+<rect x="-5" y="-177" width="10" height="15" rx="2" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.5"/>
+</g>
+<rect x="173" y="121" width="9" height="18" rx="1" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.5"/>
+<rect x="185" y="121" width="9" height="18" rx="1" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.5"/>
+<rect x="197" y="121" width="9" height="18" rx="1" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.5"/>
+<path d="M221 114 V72" fill="none" stroke="#1E6FE8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

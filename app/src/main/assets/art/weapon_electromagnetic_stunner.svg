@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="energy" data-era="8">
+<title>Электромагнитный шокер</title>
+<desc>Original era 9 energy silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#2E3740" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#2E3740" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#2E3740" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#2E3740" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#1E6FE8" stroke="#CFE3F2" stroke-width="0.7"/>
+<circle cx="-5" cy="0" r="1.4" fill="#CFE3F2" stroke="#CFE3F2" stroke-width="0.3"/>
+<path d="M-4-4 L7-23 L27-24 L24-8 L11 5 Z" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8-25 L55-28 L66-21 L65-7 L20-7 Z" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55-24 H93 V-17 H64 M55-10 H93 V-16" fill="none" stroke="#1E6FE8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85-19 l5 4 -7 4" fill="none" stroke="#CFE3F2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="15" cy="-17" r="1" fill="#1E6FE8" stroke="#1E6FE8" stroke-width="0.4"/>
+<circle cx="20" cy="-17" r="1" fill="#1E6FE8" stroke="#1E6FE8" stroke-width="0.4"/>
+</g>
+</svg>

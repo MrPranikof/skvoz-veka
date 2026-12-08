@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from local original SVG; do not hand-edit. -->
+<vector xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android" android:width="160dp" android:height="320dp" android:viewportWidth="160" android:viewportHeight="320">
+    <path android:pathData="M60 196 C52 160 62 118 80 96 C98 118 108 160 100 196 Z" android:strokeColor="#00000000" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="56" android:startY="0" android:endX="104" android:endY="0" android:tileMode="clamp">
+                <item android:offset="0" android:color="#C9BAAC" />
+                <item android:offset="0.45" android:color="#77695F" />
+                <item android:offset="1" android:color="#2F2A2A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M80 96 L74 140 L60 172 M80 96 L88 138 L100 170 M74 140 L88 138 M68 170 L92 168" android:fillColor="#00000000" android:strokeColor="#E6DACB" android:strokeWidth="1.2" android:fillAlpha="1" android:strokeAlpha="0.4" android:strokeLineJoin="round" />
+    <path android:pathData="M78 100 C66 120 58 150 60 190" android:fillColor="#00000000" android:strokeColor="#F4ECDF" android:strokeWidth="1.8" android:fillAlpha="1" android:strokeAlpha="0.55" android:strokeLineCap="round" />
+</vector>

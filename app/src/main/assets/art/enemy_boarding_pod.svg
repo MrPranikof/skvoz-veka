@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="9" data-ground-y="216">
+<title>Абордажная капсула</title>
+<desc>Original silhouette, era 10. Ground contact y=216; luminous eyes or lamps.</desc>
+<path d="M155 185 L115 178 L132 126 L122 81 L153 88 L187 32 L220 85 L258 76 L245 127 L267 182 L226 186 L191 210 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M188 50 L218 101 L214 170 L190 193 L164 168 L160 103 Z" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M189 62 V181 M164 102 L190 123 L216 102" fill="none" stroke="#3DF2FF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 121 L190 111 L206 121 L201 143 L181 143 Z" fill="#120F2A" stroke="#FF4FD8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 183 L143 213 L162 197 M235 184 L244 214 L223 199" fill="#FF4FD8" stroke="#3DF2FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="163" r="2" fill="#3DF2FF" stroke="#3DF2FF" stroke-width="0.4"/>
+<circle cx="189" cy="178" r="2" fill="#3DF2FF" stroke="#3DF2FF" stroke-width="0.4"/>
+<circle cx="208" cy="163" r="2" fill="#3DF2FF" stroke="#3DF2FF" stroke-width="0.4"/>
+</svg>

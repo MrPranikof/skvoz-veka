@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="energy" data-era="9">
+<title>Перчатка нанороя</title>
+<desc>Original era 10 energy silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#120F2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#120F2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#120F2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#120F2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.7"/>
+<circle cx="-5" cy="0" r="1.4" fill="#FF4FD8" stroke="#FF4FD8" stroke-width="0.3"/>
+<path d="M-4 5 L-6-16 L8-26 L19-23 L29-38 L35-35 L29-19 L39-42 L45-38 L38-18 L50-39 L55-34 L47-13 L59-29 L65-24 L57-7 L48 7 L22 12 L12 5 Z" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8-17 L21-18 L31-7 L23 4 L10 0 Z" fill="#120F2A" stroke="#FF4FD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 -56 l2-3 3 3 -3 2 Z" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 -48 l2-3 3 3 -3 2 Z" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M65 -40 l2-3 3 3 -3 2 Z" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 -53 l2-3 3 3 -3 2 Z" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 -65 l2-3 3 3 -3 2 Z" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 -33 l2-3 3 3 -3 2 Z" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

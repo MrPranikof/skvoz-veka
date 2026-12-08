@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="6" data-ground-y="216">
+<title>Мушкетёр</title>
+<desc>Original silhouette, era 7. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#2E261F" stroke="#2E261F" stroke-width="0.3" opacity=".24"/>
+<g transform="translate(191 216) scale(1)">
+<path d="M-20-116 L-48-42 L-30-23 L-19-31 L-2-18 L33-31 L24-115 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-102 L-34-42 M18-99 L25-39" fill="none" stroke="#C9A24B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-17-59 L-24-8 L-31-2 L-30 0 H-5 L2-50 L10-4 L4 0 H34 L24-9 L23-61 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-42 L-12-12 M15-42 L20-13" fill="none" stroke="#E6B27A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-126 L15-126 L31-109 L24-66 L32-50 L-27-49 L-21-69 L-28-109 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22-106 L-11-119 H11 L23-104 L17-77 L-16-76 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-97 H16 M-16-86 H15 M0-116 V-79" fill="none" stroke="#C9A24B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-114 L-35-106 L-42-70 L-29-66 L-17-95 M20-114 L35-105 L44-75 L31-70 L17-95" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-43-95 L-29-103 L15-95 L62-117 L67-111 L22-85 L-13-87 L-29-74 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-17-97 L12-93 L62-114" fill="none" stroke="#E6B27A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-24" y="-72" width="48" height="8" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<rect x="-5" y="-72" width="10" height="8" rx="1" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.5"/>
+<path d="M-16-131 Q-22-154-5-162 Q17-168 21-145 L17-128 L6-120 L-10-123 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34-145 L-14-160 L-11-171 L15-169 L20-156 L38-150 Q3-135-34-145 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12-167 Q20-199 33-190 Q27-176 18-170" fill="#3D2E22" stroke="#E6B27A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9-138 H-3 M7-138 H13" fill="none" stroke="#E6B27A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

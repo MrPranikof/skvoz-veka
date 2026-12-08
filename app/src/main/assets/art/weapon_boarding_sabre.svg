@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="firearm" data-era="6">
+<title>Абордажная сабля с пистолем</title>
+<desc>Original era 7 firearm silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<path d="M-4-4 L8-23 L23-23 L22-10 L11 5 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19-9 Q60-21 109-9 Q90 6 23 6 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 1 Q77 2 103-7" fill="none" stroke="#E6B27A" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-10 C5-34 29-32 28-9 C31 15 15 20 7 7" fill="none" stroke="#C9A24B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="21" y="-25" width="43" height="8" rx="2" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="18" cy="-19" r="5" fill="#C9A24B" stroke="#C9A24B" stroke-width="1.5"/>
+</g>
+</svg>

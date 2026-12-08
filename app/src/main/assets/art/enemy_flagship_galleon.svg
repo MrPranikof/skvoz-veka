@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="6" data-ground-y="216">
+<title>Флагманский галеон</title>
+<desc>Original silhouette, era 7. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#2E261F" stroke="#2E261F" stroke-width="0.3" opacity=".24"/>
+<path d="M30 167 L103 172 L114 159 L264 156 L283 144 L340 153 L363 177 L327 212 L97 213 L53 196 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 179 L332 176 L320 197 L102 201 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 188 H320 M115 205 H301" fill="none" stroke="#C9A24B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="112" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="118" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<rect x="140" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="146" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<rect x="168" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="174" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<rect x="196" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="202" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<rect x="224" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="230" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<rect x="252" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="258" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<rect x="280" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="286" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<rect x="308" y="180" width="12" height="9" rx="1" fill="#2E261F" stroke="#C9A24B" stroke-width="1.5"/>
+<circle cx="314" cy="185" r="3" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<path d="M146 170 V34 M224 164 V20 M286 155 V54" fill="none" stroke="#C9A24B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M149 45 Q124 84 144 109 L204 108 Q181 76 199 45 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M226 36 Q201 77 220 104 L281 102 Q264 73 278 36 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M147 116 Q132 135 144 157 H199 Q188 140 201 116 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 111 Q210 136 225 157 L279 151 Q266 130 281 110 Z" fill="#2E261F" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M288 68 L334 127 L290 125 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 36 L80 171 M224 23 L340 160 M222 108 L95 175 M285 55 L335 165" fill="none" stroke="#E6B27A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 22 L263 22 L254 33 L225 33 Z" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 221 Q85 213 118 221 T184 221 T250 221 T316 221 T371 221" fill="none" stroke="#C9A24B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

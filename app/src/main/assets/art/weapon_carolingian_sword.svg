@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="slashing" data-era="4">
+<title>Каролингский меч</title>
+<desc>Original era 5 slashing silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#6F6450" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#2F6BA8" stroke="#A8D0E6" stroke-width="0.7"/>
+<circle cx="-5" cy="0" r="1.4" fill="#A8D0E6" stroke="#A8D0E6" stroke-width="0.3"/>
+<path d="M26 -8.5 Q69 -10 91 -6.5 L105 0 L91 6.5 Q69 10 26 8.5 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 0 L102 0 L89 5.0 L28 5.525 Z" fill="#6F6450" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 -4.675000000000001 L89 -3.5 L102 0" fill="none" stroke="#A8D0E6" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21-18 Q14 0 21 18 L26 15 Q22 0 26-15 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="23" cy="-10" r="0.9" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0.4"/>
+<circle cx="23" cy="10" r="0.9" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0.4"/>
+<path d="M37-2 h12 m-8-2 v4 M57-2 h12" fill="none" stroke="#2F6BA8" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

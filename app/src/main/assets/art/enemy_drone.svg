@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="8" data-ground-y="216">
+<title>Дрон</title>
+<desc>Original silhouette, era 9. Ground contact y=216; luminous eyes or lamps.</desc>
+<path d="M150 105 L112 77 L103 85 L142 124 M229 105 L269 77 L278 85 L237 124 M148 129 L111 157 L119 166 L159 143 M227 129 L265 157 L275 150 L237 137" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="103" cy="77" rx="44" ry="9" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.3"/>
+<path d="M68 77 H138" fill="none" stroke="#CFE3F2" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="103" cy="77" r="4" fill="#1E6FE8" stroke="#CFE3F2" stroke-width="0.7"/>
+<ellipse cx="279" cy="77" rx="44" ry="9" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.3"/>
+<path d="M244 77 H314" fill="none" stroke="#CFE3F2" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="279" cy="77" r="4" fill="#1E6FE8" stroke="#CFE3F2" stroke-width="0.7"/>
+<ellipse cx="108" cy="164" rx="44" ry="9" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.3"/>
+<path d="M73 164 H143" fill="none" stroke="#CFE3F2" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="108" cy="164" r="4" fill="#1E6FE8" stroke="#CFE3F2" stroke-width="0.7"/>
+<ellipse cx="280" cy="158" rx="44" ry="9" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.3"/>
+<path d="M245 158 H315" fill="none" stroke="#CFE3F2" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="280" cy="158" r="4" fill="#1E6FE8" stroke="#CFE3F2" stroke-width="0.7"/>
+<path d="M142 110 L166 91 H218 L241 111 L234 139 L213 150 H165 L144 138 Z" fill="#2E3740" stroke="#1E6FE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 110 L181 101 H206 L223 113 L208 126 H177 Z" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="191" cy="147" r="11" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.4"/>
+<circle cx="191" cy="147" r="5" fill="#CFE3F2" stroke="#CFE3F2" stroke-width="0.5"/>
+</svg>

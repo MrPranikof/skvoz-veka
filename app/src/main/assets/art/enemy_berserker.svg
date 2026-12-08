@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="3" data-ground-y="216">
+<title>Берсерк</title>
+<desc>Original silhouette, era 4. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#2C3135" stroke="#2C3135" stroke-width="0.3" opacity=".24"/>
+<g transform="translate(191 216) scale(1)">
+<path d="M-20-116 L-48-42 L-30-23 L-19-31 L-2-18 L33-31 L24-115 Z" fill="#2C3135" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-102 L-34-42 M18-99 L25-39" fill="none" stroke="#B7462F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-17-59 L-24-8 L-31-2 L-30 0 H-5 L2-50 L10-4 L4 0 H34 L24-9 L23-61 Z" fill="#2C3135" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-42 L-12-12 M15-42 L20-13" fill="none" stroke="#9AA3A8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-126 L15-126 L31-109 L24-66 L32-50 L-27-49 L-21-69 L-28-109 Z" fill="#2C3135" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22-106 L-11-119 H11 L23-104 L17-77 L-16-76 Z" fill="#3A4045" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-97 H16 M-16-86 H15 M0-116 V-79" fill="none" stroke="#B7462F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-114 L-35-106 L-42-70 L-29-66 L-17-95 M20-114 L35-105 L44-75 L31-70 L17-95" fill="#2C3135" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38-41 L30-150 L37-153 L46-44 Z" fill="#3A4045" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28-153 L43-161 L61-165 L57-136 L38-130 Z" fill="#3A4045" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-24" y="-72" width="48" height="8" rx="1" fill="#2C3135" stroke="#B7462F" stroke-width="1.5"/>
+<rect x="-5" y="-72" width="10" height="8" rx="1" fill="#3A4045" stroke="#B7462F" stroke-width="1.5"/>
+<path d="M-16-131 Q-22-154-5-162 Q17-168 21-145 L17-128 L6-120 L-10-123 Z" fill="#2C3135" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18-151 L-33-169 L-25-146 L-15-139 M16-151 L30-171 L26-145 L18-138" fill="#3A4045" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-143 H-4 M6-143 H13" fill="none" stroke="#9AA3A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-14-129 L-8-111 L0-118 L8-109 L17-130 Z" fill="#2C3135" stroke="#B7462F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

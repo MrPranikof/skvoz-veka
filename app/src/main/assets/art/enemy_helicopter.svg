@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="8" data-ground-y="216">
+<title>Вертолёт</title>
+<desc>Original silhouette, era 9. Ground contact y=216; luminous eyes or lamps.</desc>
+<path d="M108 119 Q115 88 171 87 L221 96 L248 126 L228 148 L143 154 L111 140 L61 120 L36 88 L53 87 L77 108 Z" fill="#2E3740" stroke="#1E6FE8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178 95 L217 102 L237 123 L191 124 Z" fill="#F4F6F8" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 96 L181 124 M212 102 L214 123" fill="none" stroke="#CFE3F2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151 88 V70 H179 V88 M54 91 V57 M45 72 H64" fill="none" stroke="#1E6FE8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41 65 L303 72 L320 78 L64 78 Z" fill="#2E3740" stroke="#1E6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137 152 L126 174 H231 M213 149 L221 174" fill="none" stroke="#1E6FE8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54" cy="72" r="4" fill="#CFE3F2" stroke="#CFE3F2" stroke-width="1"/>
+</svg>

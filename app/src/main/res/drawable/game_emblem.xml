@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The far side of the orbit passes behind the flame. -->
+    <path android:pathData="M27,68 C21,59 34,43 51,34 C63,28 74,27 79,31"
+        android:strokeColor="#C78B55" android:strokeWidth="3" android:strokeLineCap="round" />
+    <path android:fillColor="#F8953F"
+        android:pathData="M55,29 C58,44 72,51 72,65 C72,75 64,81 54,81 C43,81 36,74 36,65 C36,55 48,47 55,29 Z" />
+    <path android:fillColor="#FFCA6B"
+        android:pathData="M57,45 C58,54 66,58 66,67 C66,74 61,78 54,78 C48,78 42,75 42,68 C42,61 51,55 57,45 Z" />
+    <path android:fillColor="#FFF1C6"
+        android:pathData="M56,59 C58,65 61,67 61,71 C61,75 58,77 54,77 C50,77 48,75 48,71 C48,67 53,65 56,59 Z" />
+    <path android:pathData="M28,68 C33,77 51,75 67,65 C78,58 86,47 84,40"
+        android:strokeColor="#301E27" android:strokeWidth="5.5" android:strokeLineCap="round" />
+    <path android:pathData="M28,68 C33,77 51,75 67,65 C78,58 86,47 84,40"
+        android:strokeColor="#FFE1A6" android:strokeWidth="2.5" android:strokeLineCap="round" />
+    <path android:fillColor="#FFF1C6"
+        android:pathData="M79,29 L81,35 L87,37 L81,39 L79,45 L77,39 L71,37 L77,35 Z" />
+</vector>

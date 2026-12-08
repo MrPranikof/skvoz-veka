@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="170dp" android:height="230dp"
+    android:viewportWidth="170" android:viewportHeight="230">
+    <!-- Taut string and two limbs, anchored on the grip at (58, 120). -->
+    <path android:pathData="M93,14 L95,216" android:strokeColor="#E6C795"
+        android:strokeWidth="1.7" android:strokeLineCap="round" />
+    <path android:pathData="M90,11 C88,30 74,49 56,70 C36,93 36,112 45,132 C55,154 74,176 90,218 L97,219 C91,186 74,159 58,135 C47,117 47,101 66,75 C84,50 94,29 96,12 Z"
+        android:strokeColor="#4A2A19" android:strokeWidth="1.5" android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="42" android:startY="82" android:endX="109" android:endY="104"
+                android:startColor="#E3AB63" android:centerColor="#A6693B" android:endColor="#593321" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M91,20 C84,48 66,62 51,88 C41,104 43,119 48,129 M56,146 C72,169 85,193 91,207"
+        android:strokeColor="#EABA78" android:strokeWidth="1.4" android:strokeLineCap="round" />
+    <path android:pathData="M42,102 C41,113 43,125 49,135 L60,131 C54,120 51,110 53,100 Z"
+        android:fillColor="#42291F" />
+    <path android:pathData="M44,105 L53,102 M44,111 L53,108 M45,117 L54,114 M47,123 L56,120 M50,129 L58,126"
+        android:strokeColor="#957053" android:strokeWidth="1.4" android:strokeLineCap="round" />
+
+    <!-- Forearm enters from the lower right. The wrist narrows into the fist. -->
+    <path android:pathData="M169,225 L159,230 L122,229 C100,201 86,178 75,159 C68,147 59,141 51,135 C45,131 43,125 45,119 L49,105 C51,96 60,94 66,99 C73,101 77,110 80,120 C83,128 90,136 99,142 C120,156 144,177 169,201 Z"
+        android:strokeColor="#512F26" android:strokeWidth="1.4" android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="75" android:startY="124" android:endX="132" android:endY="189"
+                android:startColor="#DBA27C" android:centerColor="#AE7357" android:endColor="#754735" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M82,150 C94,159 106,169 112,179 M87,140 C100,146 109,153 119,162"
+        android:strokeColor="#E6AF88" android:strokeAlpha=".57" android:strokeWidth="1.8" android:strokeLineCap="round" />
+
+    <!-- Fingertips roll over the near side of the wrapped handle. -->
+    <path android:pathData="M58,102 C54,100 46,101 42,106 C39,110 41,114 46,115 L57,114
+        M57,114 L44,115 C39,116 39,122 45,123 L58,122
+        M58,122 L46,123 C41,124 42,130 48,131 L60,129
+        M60,129 L51,131 C46,132 49,137 55,138 L65,135"
+        android:fillColor="#C68C68" android:strokeColor="#764938"
+        android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M73,114 C69,104 64,99 58,101 C53,103 53,109 56,114 L64,125 C67,129 73,128 76,124"
+        android:fillColor="#DCA381" android:strokeColor="#82513D"
+        android:strokeWidth="1.35" android:strokeLineCap="round" />
+
+    <!-- Hide cuff and narrow strap. -->
+    <path android:pathData="M98,186 L112,169 L120,172 L124,166 C141,180 155,192 170,208 L170,230 L126,230 Z"
+        android:fillColor="#503C30" android:strokeColor="#322520" android:strokeWidth="1.4" />
+    <path android:pathData="M103,189 L117,174 L127,177 L131,173 M116,211 L127,198 L139,202 L144,196 L155,200"
+        android:strokeColor="#8B6D4A" android:strokeWidth="2.1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

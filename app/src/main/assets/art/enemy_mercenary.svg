@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="5" data-ground-y="216">
+<title>Наёмник</title>
+<desc>Original silhouette, era 6. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#3A3026" stroke="#3A3026" stroke-width="0.3" opacity=".24"/>
+<g transform="translate(191 216) scale(1)">
+<path d="M-17-59 L-24-8 L-31-2 L-30 0 H-5 L2-50 L10-4 L4 0 H34 L24-9 L23-61 Z" fill="#3A3026" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-42 L-12-12 M15-42 L20-13" fill="none" stroke="#6F87A6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-126 L15-126 L31-109 L24-66 L32-50 L-27-49 L-21-69 L-28-109 Z" fill="#3A3026" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22-106 L-11-119 H11 L23-104 L17-77 L-16-76 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-97 H16 M-16-86 H15 M0-116 V-79" fill="none" stroke="#8E2B2B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-114 L-35-106 L-42-70 L-29-66 L-17-95 M20-114 L35-105 L44-75 L31-70 L17-95" fill="#3A3026" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37-13 L41-179 L46-179 L43-13 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38-177 L45-203 L51-177 L45-169 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46-175 L64-185 L66-160 L47-155 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-24" y="-72" width="48" height="8" rx="1" fill="#3A3026" stroke="#8E2B2B" stroke-width="1.5"/>
+<rect x="-5" y="-72" width="10" height="8" rx="1" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.5"/>
+<path d="M-16-131 Q-22-154-5-162 Q17-168 21-145 L17-128 L6-120 L-10-123 Z" fill="#3A3026" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-23-148 L-15-164 L5-167 L21-155 L24-146 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-141 H-3 M7-141 H14" fill="none" stroke="#6F87A6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M168 59 L180 42 L211 48 L220 65 Z" fill="#E4D3AE" stroke="#8E2B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 102 L168 157 L185 149 L195 162 L206 150 L216 157 L206 102" fill="none" stroke="#6F87A6" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

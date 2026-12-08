@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="9" data-ground-y="216">
+<title>Крейсер роя</title>
+<desc>Original silhouette, era 10. Ground contact y=216; luminous eyes or lamps.</desc>
+<path d="M26 121 L81 100 L65 72 L118 84 L148 59 L192 88 L237 58 L267 86 L323 70 L306 101 L367 120 L310 144 L329 166 L272 157 L241 182 L193 154 L145 182 L116 156 L64 168 L80 142 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 118 L148 91 L192 105 L237 91 L287 119 L239 144 L191 132 L146 145 Z" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="193" cy="120" rx="35" ry="17" fill="#120F2A" stroke="#FF4FD8" stroke-width="1.5"/>
+<ellipse cx="193" cy="120" rx="17" ry="7" fill="#3DF2FF" stroke="#0A0E24" stroke-width="0.8"/>
+<path d="M94 113 V128" fill="none" stroke="#FF4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 113 V128" fill="none" stroke="#FF4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M265 113 V128" fill="none" stroke="#FF4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M295 113 V128" fill="none" stroke="#FF4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154 72 L162 94 M234 72 L225 94 M152 167 L162 143 M236 166 L225 142" fill="none" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="9" data-ground-y="216">
+<title>Пришелец-солдат</title>
+<desc>Original silhouette, era 10. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#120F2A" stroke="#120F2A" stroke-width="0.3" opacity=".24"/>
+<g transform="translate(192 216) scale(1.02)">
+<path d="M-20-116 L-48-42 L-30-23 L-19-31 L-2-18 L33-31 L24-115 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-102 L-34-42 M18-99 L25-39" fill="none" stroke="#3DF2FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-17-59 L-24-8 L-31-2 L-30 0 H-5 L2-50 L10-4 L4 0 H34 L24-9 L23-61 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-42 L-12-12 M15-42 L20-13" fill="none" stroke="#0A0E24" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-126 L15-126 L31-109 L24-66 L32-50 L-27-49 L-21-69 L-28-109 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22-106 L-11-119 H11 L23-104 L17-77 L-16-76 Z" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-97 H16 M-16-86 H15 M0-116 V-79" fill="none" stroke="#3DF2FF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-114 L-35-106 L-42-70 L-29-66 L-17-95 M20-114 L35-105 L44-75 L31-70 L17-95" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-43-95 L-29-103 L15-95 L62-117 L67-111 L22-85 L-13-87 L-29-74 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-17-97 L12-93 L62-114" fill="none" stroke="#0A0E24" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18-91 L55-109" fill="none" stroke="#3DF2FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="6" cy="-93" r="4" fill="#FF4FD8" stroke="#FF4FD8" stroke-width="1"/>
+<rect x="-24" y="-72" width="48" height="8" rx="1" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.5"/>
+<rect x="-5" y="-72" width="10" height="8" rx="1" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.5"/>
+<path d="M-16-131 Q-22-154-5-162 Q17-168 21-145 L17-128 L6-120 L-10-123 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-21-140 L-32-164 L-10-155 L0-178 L11-156 L29-169 L21-138 L11-124 L-10-124 Z" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-144 L-4-140 L-11-135 Z M4-140 L17-146 L12-135 Z" fill="#FF4FD8" stroke="#FF4FD8" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M156 85 L122 69 L135 100 M222 85 L255 68 L244 101" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179 133 L190 147 L205 132" fill="none" stroke="#FF4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

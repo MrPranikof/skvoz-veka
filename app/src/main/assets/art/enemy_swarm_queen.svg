@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="9" data-ground-y="216">
+<title>Матка роя</title>
+<desc>Original silhouette, era 10. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#120F2A" stroke="#120F2A" stroke-width="0.3" opacity=".24"/>
+<path d="M157 98 L105 79 L36 117 L98 94 L157 107 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M149 140 L100 125 L26 165 L93 140 L149 149 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154 156 L113 160 L63 216 L106 175 L154 165 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 98 L277 79 L346 117 L284 94 L225 107 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233 140 L282 125 L356 165 L289 140 L233 149 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M228 156 L269 160 L319 216 L276 175 L228 165 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M153 99 Q139 63 167 36 L191 16 L215 36 Q244 62 229 99 L245 133 Q247 178 217 208 L191 222 L165 208 Q135 178 139 133 Z" fill="#120F2A" stroke="#3DF2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M173 45 L191 31 L209 45 L220 76 L208 93 L174 93 L162 77 Z" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 72 L180 78 L173 86 M201 78 L217 70 L208 86" fill="none" stroke="#FF4FD8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="191" cy="136" rx="33" ry="41" fill="#161B3A" stroke="#3DF2FF" stroke-width="1.6"/>
+<path d="M172 110 Q191 121 210 110" fill="none" stroke="#3DF2FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 126 Q191 137 218 126" fill="none" stroke="#3DF2FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M163 143 Q191 154 219 143" fill="none" stroke="#3DF2FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M169 159 Q191 170 213 159" fill="none" stroke="#3DF2FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177 174 Q191 185 205 174" fill="none" stroke="#3DF2FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="191" cy="136" rx="18" ry="23" fill="#120F2A" stroke="#FF4FD8" stroke-width="1.3"/>
+<path d="M191 119 L201 135 L191 152 L181 135 Z" fill="#3DF2FF" stroke="#0A0E24" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 41 L146 21 L151 59 M214 41 L237 20 L231 60" fill="#120F2A" stroke="#3DF2FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

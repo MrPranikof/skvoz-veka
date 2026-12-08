@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="7" data-ground-y="216">
+<title>Стальной цеппелин</title>
+<desc>Original silhouette, era 8. Ground contact y=216; luminous eyes or lamps.</desc>
+<path d="M31 111 Q61 52 179 50 Q291 43 353 101 Q317 151 199 155 Q79 157 31 111 Z" fill="#24221F" stroke="#E07B1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 105 Q173 72 340 101 M44 115 Q175 144 338 110 M58 86 Q194 52 317 83" fill="none" stroke="#8F8A80" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M91 62 Q76 104 91 147" fill="none" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M139 62 Q124 104 139 147" fill="none" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M187 62 Q172 104 187 147" fill="none" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M235 62 Q220 104 235 147" fill="none" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M281 62 Q266 104 281 147" fill="none" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 85 L340 52 L346 91 L371 107 L344 119 L342 153 L312 128 Z" fill="#2F2D2A" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 153 L155 176 L225 176 L242 151 Z" fill="#2F2D2A" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M163 153 V166 M212 153 V166" fill="none" stroke="#E07B1F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="163" y="162" width="9" height="6" rx="1" fill="#24221F" stroke="#E07B1F" stroke-width="1.5"/>
+<rect x="181" y="162" width="9" height="6" rx="1" fill="#24221F" stroke="#E07B1F" stroke-width="1.5"/>
+<rect x="199" y="162" width="9" height="6" rx="1" fill="#24221F" stroke="#E07B1F" stroke-width="1.5"/>
+<rect x="217" y="162" width="9" height="6" rx="1" fill="#24221F" stroke="#E07B1F" stroke-width="1.5"/>
+<path d="M99 147 L91 177 H122 L131 151 M256 148 L260 175 H288 L282 138" fill="#24221F" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="175" r="8" fill="#24221F" stroke="#8F8A80" stroke-width="1.4"/>
+<circle cx="273" cy="173" r="8" fill="#24221F" stroke="#8F8A80" stroke-width="1.4"/>
+<path d="M110 161 V189 M97 175 H123 M273 159 V187 M260 173 H286" fill="none" stroke="#8F8A80" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M169 177 L172 190 H211 L214 177" fill="#24221F" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="157" cy="107" r="2" fill="#E07B1F" stroke="#E07B1F" stroke-width="0.4"/>
+<circle cx="186" cy="104" r="2" fill="#E07B1F" stroke="#E07B1F" stroke-width="0.4"/>
+<circle cx="215" cy="104" r="2" fill="#E07B1F" stroke="#E07B1F" stroke-width="0.4"/>
+<circle cx="244" cy="105" r="2" fill="#E07B1F" stroke="#E07B1F" stroke-width="0.4"/>
+</svg>

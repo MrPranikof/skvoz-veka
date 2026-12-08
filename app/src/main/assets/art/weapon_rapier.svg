@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="piercing" data-era="6">
+<title>Шпага</title>
+<desc>Original era 7 piercing silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#2E261F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#C9A24B" stroke="#E6B27A" stroke-width="0.7"/>
+<circle cx="-5" cy="0" r="1.4" fill="#E6B27A" stroke="#E6B27A" stroke-width="0.3"/>
+<path d="M27 -2.55 Q77 -3 99 -1.9500000000000002 L113 0 L99 1.9500000000000002 Q77 3 27 2.55 Z" fill="#3D2E22" stroke="#C9A24B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 0 L110 0 L97 1.5 L29 1.6575 Z" fill="#2E261F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33 -1.4025 L97 -1.0499999999999998 L110 0" fill="none" stroke="#E6B27A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12-6 C5-27 36-28 37-6 C43 13 22 24 12 7 M20-15 Q6-1 24 15" fill="none" stroke="#C9A24B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

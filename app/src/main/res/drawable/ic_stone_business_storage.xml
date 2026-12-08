@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from local original SVG; do not hand-edit. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="40dp" android:height="40dp" android:viewportWidth="40" android:viewportHeight="40">
+    <path android:pathData="M14 7 h12 v3 c0 2 -2 3 -2 5 c5 2 8 7 7 13 c-1 6 -6 9 -11 9 s-10 -3 -11 -9 c-1 -6 2 -11 7 -13 c0 -2 -2 -3 -2 -5 Z" android:fillColor="#E9DCC2" android:strokeColor="#00000000" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" />
+    <path android:pathData="M11 22 l3 3 l3 -3 l3 3 l3 -3 l3 3 l3 -3" android:fillColor="#00000000" android:strokeColor="#C2542D" android:strokeWidth="1.6" android:fillAlpha="1" android:strokeAlpha="1" />
+</vector>

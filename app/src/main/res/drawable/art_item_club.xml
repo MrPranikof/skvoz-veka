@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from local original SVG; do not hand-edit. -->
+<vector xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android" android:width="160dp" android:height="320dp" android:viewportWidth="160" android:viewportHeight="320">
+    <path android:pathData="M71 250 L72 130 C66 110 56 90 54 62 C52 32 60 6 80 3 C102 0 110 26 106 56 C104 84 94 108 88 130 L89 250 Z" android:strokeColor="#00000000" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="0" android:endX="106" android:endY="0" android:tileMode="clamp">
+                <item android:offset="0" android:color="#D08A4E" />
+                <item android:offset="0.3" android:color="#7A4526" />
+                <item android:offset="1" android:color="#2B1710" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M66 108 C60 88 58 66 60 44" android:fillColor="#00000000" android:strokeColor="#F0B47C" android:strokeWidth="2.4" android:fillAlpha="1" android:strokeAlpha="0.55" android:strokeLineCap="round" />
+    <group android:rotation="-25" android:pivotX="70" android:pivotY="34">
+        <path android:pathData="M64.5 34 a5.5 3.4 0 1 0 11 0 a5.5 3.4 0 1 0 -11 0 Z" android:fillColor="#4A2814" android:strokeColor="#00000000" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" />
+    </group>
+    <path android:pathData="M89.4 62 a4.6 2.8 0 1 0 9.2 0 a4.6 2.8 0 1 0 -9.2 0 Z" android:fillColor="#3A1F10" android:strokeColor="#00000000" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" />
+    <path android:pathData="M78.4 16 a3.6 2.2 0 1 0 7.2 0 a3.6 2.2 0 1 0 -7.2 0 Z" android:fillColor="#5A321A" android:strokeColor="#00000000" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" />
+    <path android:pathData="M56 46 l-10 -5 l11 -1 Z M104 32 l9 -7 l-5 11 Z M56 78 l-9 3 l10 3 Z M102 84 l8 2 l-8 3 Z" android:fillColor="#6E3E22" android:strokeColor="#00000000" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" />
+</vector>

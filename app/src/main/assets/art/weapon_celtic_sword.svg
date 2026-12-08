@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" data-grip-x="24" data-grip-y="110" data-weapon-class="slashing" data-era="3">
+<title>Длинный кельтский меч</title>
+<desc>Original era 4 slashing silhouette. Palm grip (24,110).</desc>
+<g transform="translate(24 110) rotate(-48)">
+<path d="M-5-5 L17-5 L18 5 L-5 5 Z" fill="#3A4045" stroke="#B7462F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-1-4 l2 8" fill="none" stroke="#2C3135" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4-4 l2 8" fill="none" stroke="#2C3135" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9-4 l2 8" fill="none" stroke="#2C3135" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14-4 l2 8" fill="none" stroke="#2C3135" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-5" cy="0" rx="2" ry="6" fill="#B7462F" stroke="#9AA3A8" stroke-width="0.7"/>
+<path d="M23 -7.6499999999999995 Q73 -9 95 -5.8500000000000005 L109 0 L95 5.8500000000000005 Q73 9 23 7.6499999999999995 Z" fill="#3A4045" stroke="#B7462F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 0 L106 0 L93 4.5 L25 4.9725 Z" fill="#2C3135" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29 -4.2075000000000005 L93 -3.15 L106 0" fill="none" stroke="#9AA3A8" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18-9 Q25-6 30-10 L30 10 Q24 7 18 9 Z" fill="#B7462F" stroke="#9AA3A8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

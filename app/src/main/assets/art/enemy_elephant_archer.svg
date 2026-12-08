@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" width="390" height="240" data-era="4" data-ground-y="216">
+<title>Лучник на слоне</title>
+<desc>Original silhouette, era 5. Ground contact y=216; luminous eyes or lamps.</desc>
+<ellipse cx="191" cy="218" rx="123" ry="5" fill="#6F6450" stroke="#6F6450" stroke-width="0.3" opacity=".24"/>
+<path d="M73 121 Q91 80 157 88 Q211 78 248 108 L275 103 Q309 115 315 145 L319 184 Q328 198 334 176 L343 180 Q341 214 319 211 Q301 204 303 178 L287 166 L277 213 H251 L249 169 L205 175 L193 215 H171 L165 172 L127 171 L113 215 H88 L90 161 L78 151 L67 175 L59 169 Z" fill="#6F6450" stroke="#2F6BA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 107 Q166 87 231 108 L225 154 L185 167 L128 158 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="271" cy="137" rx="27" ry="36" fill="#6F6450" stroke="#2F6BA8" stroke-width="2"/>
+<path d="M264 114 Q285 138 267 162" fill="none" stroke="#A8D0E6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 157 Q315 168 344 154 Q327 181 296 171 Z" fill="#A8D0E6" stroke="#2F6BA8" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="297" cy="131" r="3" fill="#A8D0E6" stroke="#A8D0E6" stroke-width="0.7"/>
+<g transform="translate(177 112) scale(0.55)">
+<path d="M-17-59 L-24-8 L-31-2 L-30 0 H-5 L2-50 L10-4 L4 0 H34 L24-9 L23-61 Z" fill="#6F6450" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10-42 L-12-12 M15-42 L20-13" fill="none" stroke="#A8D0E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-126 L15-126 L31-109 L24-66 L32-50 L-27-49 L-21-69 L-28-109 Z" fill="#6F6450" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22-106 L-11-119 H11 L23-104 L17-77 L-16-76 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-15-97 H16 M-16-86 H15 M0-116 V-79" fill="none" stroke="#2F6BA8" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-20-114 L-35-106 L-42-70 L-29-66 L-17-95 M20-114 L35-105 L44-75 L31-70 L17-95" fill="#6F6450" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-51-112 Q-90-79-47-48 M-51-112 L-31-78 L-47-48 M-74-79 H51 L43-85 M51-79 L43-73" fill="none" stroke="#2F6BA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-24" y="-72" width="48" height="8" rx="1" fill="#6F6450" stroke="#2F6BA8" stroke-width="1.5"/>
+<rect x="-5" y="-72" width="10" height="8" rx="1" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.5"/>
+<path d="M-16-131 Q-22-154-5-162 Q17-168 21-145 L17-128 L6-120 L-10-123 Z" fill="#6F6450" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18-142 Q-22-162 1-165 Q22-163 22-140 L10-136 L9-123 L1-130 L-7-124 L-10-140 Z" fill="#EDE6D8" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-17-163 Q-2-184 22-171 L25-163 L-7-168 Z" fill="#2F6BA8" stroke="#A8D0E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-9-146 H-3 M6-146 H13" fill="none" stroke="#A8D0E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M137 105 L145 82 L195 82 L211 107 Z" fill="#6F6450" stroke="#2F6BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 89 H199" fill="none" stroke="#A8D0E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

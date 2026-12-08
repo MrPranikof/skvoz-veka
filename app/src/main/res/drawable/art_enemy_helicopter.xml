@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from local original SVG; do not hand-edit. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="390dp" android:height="240dp" android:viewportWidth="390" android:viewportHeight="240">
+    <path android:pathData="M108 119 Q115 88 171 87 L221 96 L248 126 L228 148 L143 154 L111 140 L61 120 L36 88 L53 87 L77 108 Z" android:fillColor="#2E3740" android:strokeColor="#1E6FE8" android:strokeWidth="2.2" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M178 95 L217 102 L237 123 L191 124 Z" android:fillColor="#F4F6F8" android:strokeColor="#1E6FE8" android:strokeWidth="1.8" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M175 96 L181 124 M212 102 L214 123" android:fillColor="#00000000" android:strokeColor="#CFE3F2" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M151 88 V70 H179 V88 M54 91 V57 M45 72 H64" android:fillColor="#00000000" android:strokeColor="#1E6FE8" android:strokeWidth="3" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M41 65 L303 72 L320 78 L64 78 Z" android:fillColor="#2E3740" android:strokeColor="#1E6FE8" android:strokeWidth="1.8" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M137 152 L126 174 H231 M213 149 L221 174" android:fillColor="#00000000" android:strokeColor="#1E6FE8" android:strokeWidth="3" android:fillAlpha="1" android:strokeAlpha="1" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M50.0,72.0 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0 Z" android:fillColor="#CFE3F2" android:strokeColor="#CFE3F2" android:strokeWidth="1" android:fillAlpha="1" android:strokeAlpha="1" />
+</vector>
