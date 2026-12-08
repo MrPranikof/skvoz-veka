@@ -1,10 +1,6 @@
 package ru.skvozveka
 
 import android.content.SharedPreferences
-import android.content.Context
-import android.content.ContentValues
-import android.database.sqlite.SQLiteDatabase
-import android.database.sqlite.SQLiteOpenHelper
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -17,29 +13,13 @@ data class PlayerSettings(
     fun text(ru: String, en: String) = if (language == "en") en else ru
 }
 
-class GameStorage(private val preferences: SharedPreferences, context: Context, databaseName: String = "campaign.db") {
-    private val database = object : SQLiteOpenHelper(context.applicationContext ?: context, databaseName, null, 1) {
-            override fun onCreate(db: SQLiteDatabase) {
-                db.execSQL("CREATE TABLE campaign (slot INTEGER PRIMARY KEY CHECK(slot = 1), snapshot TEXT NOT NULL, last_seen INTEGER NOT NULL)")
-            }
-
-            override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) = Unit
-    }
-
-    private fun write(game: Game, lastSeen: Long) {
-        val values = ContentValues().apply {
-            put("slot", 1)
-            put("snapshot", encode(game).toString())
-            put("last_seen", lastSeen)
-        }
-        database.writableDatabase.replaceOrThrow("campaign", null, values)
-    }
-
-    private fun read(column: String): String? =
-        database.readableDatabase.query("campaign", arrayOf(column), "slot = 1", null, null, null, null)
-            .use { if (it.moveToFirst()) it.getString(0) else null }
-
-    internal fun close() { database.close() }
+internal class GameStorage(
+    private val preferences: SharedPreferences,
+    private val database: ProfileDatabase,
+    private val accountId: String = GUEST_ACCOUNT,
+) {
+    private fun write(game: Game, lastSeen: Long) =
+        database.saveCampaign(accountId, CampaignSnapshot(encode(game).toString(), lastSeen))
 
     var restoreError: Boolean = false
         private set
@@ -69,9 +49,9 @@ class GameStorage(private val preferences: SharedPreferences, context: Context, 
             .putBoolean("tutorialSkipped", progress.skipped).apply()
     }
     fun save(g: Game) = write(g, System.currentTimeMillis())
-    fun awaySeconds(now: Long) = ((now - (read("last_seen")?.toLong() ?: preferences.getLong("lastSeen", now))) / 1000.0).coerceAtLeast(0.0)
+    fun awaySeconds(now: Long) = ((now - (database.campaign(accountId)?.lastSeen ?: preferences.getLong("lastSeen", now))) / 1000.0).coerceAtLeast(0.0)
     fun restore(): Game {
-        val stored = read("snapshot")
+        val stored = database.campaign(accountId)?.json
         val legacy = preferences.getString("save", null)
         val raw = stored ?: legacy ?: return Game()
         val game = runCatching { decode(JSONObject(raw)) }.getOrElse {

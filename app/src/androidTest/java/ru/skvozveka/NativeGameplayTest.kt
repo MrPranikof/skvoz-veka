@@ -128,7 +128,8 @@ class NativeGameplayTest {
         val databaseName = "migration-test.db"
         prefs.edit().clear().commit()
         databaseContext.deleteDatabase(databaseName)
-        val storage = GameStorage(prefs, databaseContext, databaseName)
+        val database = ProfileDatabase(databaseContext, databaseName)
+        val storage = GameStorage(prefs, database)
         try {
             val game = Game(stage = 4, gold = 12345.0, kills = 200)
             val before = GameStorage.encode(game).toString()
@@ -151,7 +152,7 @@ class NativeGameplayTest {
             assertEquals(before, prefs.getString("save", null))
             assertEquals(game, storage.restore())
         } finally {
-            storage.close()
+            database.close()
             databaseContext.deleteDatabase(databaseName)
             prefs.edit().clear().commit()
         }

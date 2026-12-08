@@ -29,6 +29,7 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import kotlin.random.Random
 import androidx.lifecycle.ViewModelProvider
 import androidx.compose.material3.OutlinedTextField
@@ -301,33 +302,78 @@ class MainActivity : ComponentActivity() {
                 Text(remember { audio.debugStatus() }, color = MutedBone)
             }
             Prompt.PROFILE -> {
-                var pin by remember { mutableStateOf("") }
-                var incorrect by remember { mutableStateOf(false) }
+                var login by remember { mutableStateOf("") }
+                var password by remember { mutableStateOf("") }
+                var registering by remember { mutableStateOf(false) }
+                var error by remember { mutableStateOf<String?>(null) }
+                var busy by remember { mutableStateOf(false) }
+                val scope = rememberCoroutineScope()
+                val account = model.account
                 GameDialog(t("Профиль", "Profile"), dismiss, confirmLabel = t("Закрыть", "Close")) {
-                    if (model.administrator) {
-                        Text(t("Администратор", "Administrator"), color = MutedBone)
-                        GameButton(t("Демонстрация", "Demonstration"), { action("demo", 0) }, Modifier.fillMaxWidth(), color = GameStone)
+                    if (account != null) {
+                        Text(account.login, color = Bone)
+                        Text(if (account.admin) t("Администратор", "Administrator") else t("Игрок", "Player"), color = MutedBone)
+                        if (account.admin) {
+                            GameButton(t("Демонстрация", "Demonstration"), { action("demo", 0) }, Modifier.fillMaxWidth(), color = GameStone)
+                        }
                         GameButton(t("Выйти из профиля", "Sign out"), {
-                            if (demo) action("endDemo", 0)
                             model.signOut()
+                            refreshProfile()
                         }, Modifier.fillMaxWidth(), color = GameStone)
                     } else {
-                        Text(t("Игрок", "Player"), color = MutedBone)
+                        Text(t("Гость", "Guest"), color = MutedBone)
                         OutlinedTextField(
-                            value = pin,
-                            onValueChange = { pin = it.filter(Char::isDigit).take(6); incorrect = false },
-                            label = { Text(t("PIN администратора", "Administrator PIN")) },
+                            value = login,
+                            onValueChange = { login = it.take(24); error = null },
+                            label = { Text(t("Логин", "Username")) },
                             singleLine = true,
-                            isError = incorrect,
-                            visualTransformation = PasswordVisualTransformation(),
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                            enabled = !busy,
                             modifier = Modifier.fillMaxWidth(),
                         )
-                        if (incorrect) Text(t("Неверный PIN", "Incorrect PIN"), color = MutedBone)
-                        GameButton(t("Войти", "Sign in"), {
-                            incorrect = !model.signIn(pin)
-                            pin = ""
-                        }, Modifier.fillMaxWidth(), color = GameStone)
+                        OutlinedTextField(
+                            value = password,
+                            onValueChange = { password = it.take(128); error = null },
+                            label = { Text(t("Пароль", "Password")) },
+                            singleLine = true,
+                            enabled = !busy,
+                            visualTransformation = PasswordVisualTransformation(),
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        if (registering) {
+                            Text(t("Логин: 3–24 латинских символа, цифры или . _ -. Пароль: от 8 символов.",
+                                "Username: 3–24 Latin letters, digits or . _ -. Password: at least 8 characters."), color = MutedBone)
+                        }
+                        error?.let { Text(it, color = MutedBone) }
+                        GameButton(
+                            if (registering) t("Создать аккаунт", "Create account") else t("Войти", "Sign in"),
+                            {
+                                busy = true
+                                error = null
+                                scope.launch {
+                                    try {
+                                        val success = if (registering) model.register(login, password)
+                                            else model.signIn(login, password)
+                                        if (success) {
+                                            login = ""; password = ""
+                                            registering = false
+                                            refreshProfile()
+                                        } else {
+                                            error = if (registering) t("Выберите свободный логин и пароль от 8 символов.", "Choose an available username and a password of at least 8 characters.")
+                                                else t("Неверный логин или пароль.", "Incorrect username or password.")
+                                        }
+                                    } finally {
+                                        busy = false
+                                    }
+                                }
+                            },
+                            Modifier.fillMaxWidth(), color = GameStone, enabled = !busy,
+                        )
+                        GameButton(
+                            if (registering) t("Уже есть аккаунт", "I already have an account") else t("Регистрация", "Register"),
+                            { registering = !registering; error = null },
+                            Modifier.fillMaxWidth(), color = GameStone, enabled = !busy,
+                        )
                     }
                 }
             }
@@ -367,15 +413,35 @@ class MainActivity : ComponentActivity() {
     private fun t(ru: String, en: String) = preferences.text(ru,en)
     private fun message(ru: String, en: String) = Toast.makeText(this,t(ru,en),Toast.LENGTH_SHORT).show()
     private fun save() = model.save()
+    private fun refreshProfile() {
+        GameNotifications.cancel(this)
+        preferences = storage.settings()
+        tutorial = storage.tutorial(game)
+        tutorialHint = null
+        bossNotice = false
+        unlocked = false
+        offline = 0.0
+        tab = -1
+        audio.setSettings(preferences.soundVolume, preferences.musicVolume)
+        audio.setEra(game.era)
+        creditOffline()
+    }
+
+    private fun creditOffline() {
+        if (demo) return
+        val seconds = storage.awaySeconds(System.currentTimeMillis())
+        val earnings = game.offline(seconds)
+        if (earnings > 0) {
+            model.update { it.copy(gold = it.gold + earnings) }
+            if (seconds >= 60) offline += earnings
+        }
+        save()
+    }
+
     override fun onResume() {
         super.onResume()
         GameNotifications.cancel(this)
-        if (!demo) {
-            val seconds = storage.awaySeconds(System.currentTimeMillis())
-            val earnings = game.offline(seconds)
-            if (earnings > 0) { model.update { it.copy(gold = it.gold + earnings) }; if (seconds>=60) offline += earnings }
-            save()
-        }
+        creditOffline()
         if (preferences.notifications && !GameNotifications.canNotify(this)) updateSettings(preferences.copy(notifications=false))
         if (::audio.isInitialized) audio.resume()
         active = true

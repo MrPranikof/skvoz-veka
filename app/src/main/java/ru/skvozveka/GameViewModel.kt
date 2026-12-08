@@ -1,29 +1,46 @@
 package ru.skvozveka
 
 import android.app.Application
-import android.content.Context
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
 
 class GameViewModel(application: Application) : AndroidViewModel(application) {
-    internal val storage = GameStorage(application.getSharedPreferences("history", Context.MODE_PRIVATE), application)
+    private val profiles = ProfileRepository(application)
+    internal var account by mutableStateOf(profiles.active())
+        private set
+    internal var storage = profiles.storageFor(account)
+        private set
     var game by mutableStateOf(storage.restore())
         private set
     var demo by mutableStateOf(false)
         private set
-    var administrator by mutableStateOf(false)
-        private set
+    val administrator get() = account?.admin == true
 
-    fun signIn(pin: String): Boolean {
-        administrator = pin == "862413"
-        return administrator
+    suspend fun signIn(login: String, password: String): Boolean {
+        val next = profiles.authenticate(login, password) ?: return false
+        switchAccount(next)
+        return true
     }
 
-    fun signOut() {
-        leaveDemo()
-        administrator = false
+    suspend fun register(login: String, password: String): Boolean {
+        val next = profiles.register(login, password) ?: return false
+        switchAccount(next)
+        return true
+    }
+
+    fun signOut() = switchAccount(null)
+
+    private fun switchAccount(next: LocalAccount?) {
+        save()
+        val nextStorage = profiles.storageFor(next)
+        val nextGame = nextStorage.restore()
+        profiles.setActive(next)
+        storage = nextStorage
+        account = next
+        demo = false
+        game = nextGame
     }
 
     fun update(operation: (Game) -> Game) {
@@ -53,5 +70,5 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         game = Game()
     }
 
-    override fun onCleared() = storage.close()
+    override fun onCleared() = profiles.close()
 }
